@@ -1,7 +1,7 @@
 # Usage:
 #   docker build -t nti .
 #   docker run --rm -v "$PWD/cases:/data" nti /data/capture.pcap -o /data/reports
-FROM python:3.12-slim
+FROM python:3.15-slim
 
 ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 MPLBACKEND=Agg
 WORKDIR /app
